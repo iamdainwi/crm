@@ -1,0 +1,27 @@
+{
+    "compilerOptions": {
+        /* Base Options */
+        "target": "ES2022", /* Updated to ES2022 to allow top-level await (great for DB connections) */
+        "module": "NodeNext", /* Aligned with moduleResolution for correct ESM behavior */
+        "moduleResolution": "NodeNext", /* The standard for Node.js ESM */
+        "esModuleInterop": true, /* Crucial for importing Express (CJS) into ESM */
+        "forceConsistentCasingInFileNames": true,
+        "skipLibCheck": true,
+        /* Strict Type-Checking */
+        "strict": true,
+        "noImplicitAny": true,
+        "strictNullChecks": true,
+        /* Build Options */
+        "rootDir": "./src",
+        "outDir": "./dist",
+        "removeComments": true,
+        "sourceMap": true
+    },
+    "include": [
+        "src/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        "drizzle.config.ts"
+    ]
+}
