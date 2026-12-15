@@ -40,3 +40,7 @@
 # typescript
 /client/*.tsbuildinfo
 /client/next-env.d.ts
+
+# server env files
+/server/.env*
+!/server/.env.example
